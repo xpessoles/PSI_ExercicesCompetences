@@ -16,17 +16,28 @@
 \marginnote{\textbf{Pas de corrigé pour cet exercice.}}
 \fi
 
+
 \ifprof
 \else
 Soit le mécanisme suivant. On a $\vect{AB}=H\vect{j_1}+R\vect{i_1}$ et $\vect{BC}=L\vect{i_2}$. On a $H=\SI{20}{mm}$, $R=\SI{20}{mm}$, $L=\SI{10}{mm}$. 
+\fi
+
+\ifprof
 \begin{marginfigure}
 \includegraphics[width=.8\linewidth]{08_RR3D_01}
 \end{marginfigure}
+\else
+\begin{center}
+\includegraphics[width=.8\linewidth]{08_RR3D_01}
+\end{center}
+
 \fi
 
 
 % ==============================================
 \ifprof
+\else
+\ifcolle
 \else
 \marginnote{
 \begin{solution}
@@ -37,6 +48,8 @@ Soit le mécanisme suivant. On a $\vect{AB}=H\vect{j_1}+R\vect{i_1}$ et $\vect{B
 \end{solution}
 Corrigé  voir \ref{CIN:02:B2:13:08}.}
 \fi
+\fi
+
 % ==============================================
 \question{Donner l'ensemble des positions accessibles par le point $C$.}
 \ifprof
