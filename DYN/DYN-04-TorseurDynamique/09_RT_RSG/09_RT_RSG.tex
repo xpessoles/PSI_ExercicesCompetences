@@ -25,10 +25,23 @@ On fait l'hypothèse de roulement sans glissement au point $I$. De plus :
 \item $G_1$ désigne le centre d'inertie de \textbf{1} tel que $\vect{AG_1}=-\ell\vect{i_1}$, on note $m_1$ la masse de \textbf{1} et $\inertie{G_1}{1}=\matinertie{A_1}{B_1}{C_1}{0}{0}{0}{\bas{1}}$; 
 \item $G_2=B$ désigne le centre d'inertie de \textbf{2}, on note $m_2$ la masse de \textbf{2} et $\inertie{G_2}{2}=\matinertie{A_2}{B_2}{C_2}{0}{0}{0}{\bas{2}}$.
 \end{itemize}
+
+\fi
+
+
+\ifprof
 \begin{marginfigure}
 \includegraphics[width=\linewidth]{09_RT_RSG_01}
 \end{marginfigure}
+\else
+\begin{center}
+\includegraphics[width=.7\linewidth]{09_RT_RSG_01}
+\end{center}
 
+\fi
+
+\ifcolle
+\else
 On donne  $\vectv{B}{2}{0} = \lambdap\vi{1} + \thetap\left(\lambda(t)\vj{1}-R\vi{0} \right)$
 et
 
@@ -36,9 +49,8 @@ $\vectg{B}{2}{0}  = \lambdapp(t)\vi{1} %+\lambdap(t)\thetap\vj{1}
 + \thetapp(t)\left(\lambda(t)\vj{1}-R\vi{0} \right)
 + \thetap(t)\left(2\lambdap(t)\vj{1}-\lambda(t)\thetap\vi{1} \right)
 $.
-
-
 \fi
+
 
 
 
